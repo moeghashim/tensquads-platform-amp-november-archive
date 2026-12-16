@@ -57,12 +57,12 @@
 		"evals": "tsx apps/evals/src/main.ts"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.6",
-		"@types/node": "^26.6.6",
-		"fallow": "3.41.0",
+		"@biomejs/biome": "2.6.11",
+		"@types/node": "^26.6.12",
+		"fallow": "3.57.0",
 		"husky": "^9.1.7",
 		"pg": "8.23.1",
-		"tsx": "^4.23.15",
+		"tsx": "^4.23.16",
 		"typescript": "7.0.2",
 		"yaml": "2.9.1"
 	},
